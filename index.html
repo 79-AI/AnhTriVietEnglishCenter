@@ -1,0 +1,1031 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trung Tâm Ngoại Ngữ Anh Trí Việt | Fly Up Learning</title>
+  <meta name="description" content="Trung Tâm Ngoại Ngữ Anh Trí Việt – Chuyên đào tạo Anh Văn Mầm Non, Tiểu Học, THCS, THPT, Cambridge, TOEIC, IELTS tại Long Xuyên, An Giang." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Open Sans', sans-serif; color: #222; background: #fff; overflow-x: hidden; }
+    a { text-decoration: none; color: inherit; }
+    img { max-width: 100%; display: block; }
+    ul { list-style: none; }
+
+    :root {
+      --red: #D0021B; --red-dark: #a80016; --white: #ffffff;
+      --gray-bg: #f8f8f8; --gray-text: #555;
+      --shadow: 0 4px 24px rgba(0,0,0,0.10); --radius: 12px; --t: 0.3s ease;
+    }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+    .section-title { font-family: 'Montserrat', sans-serif; font-size: 2rem; font-weight: 800; color: #111; margin-bottom: 12px; }
+    .section-title span { color: var(--red); }
+    .section-subtitle { font-size: 1rem; color: var(--gray-text); max-width: 600px; line-height: 1.7; }
+    .section-header { text-align: center; margin-bottom: 50px; }
+    .btn { display: inline-block; padding: 14px 32px; border-radius: 50px; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 0.95rem; cursor: pointer; transition: var(--t); border: none; letter-spacing: 0.5px; }
+    .btn-red { background: var(--red); color: #fff; box-shadow: 0 4px 16px rgba(208,2,27,0.35); }
+    .btn-red:hover { background: var(--red-dark); transform: translateY(-2px); }
+    .btn-white { background: #fff; color: var(--red); border: 2px solid #fff; }
+    .btn-white:hover { background: transparent; color: #fff; }
+
+    /* ─── LANGUAGE TOGGLE ─── */
+    .lang-toggle {
+      display: flex; align-items: center; gap: 0;
+      border: 2px solid var(--red); border-radius: 50px;
+      overflow: hidden; height: 36px;
+    }
+    .lang-btn {
+      padding: 0 14px; height: 100%; border: none; background: transparent;
+      font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 0.78rem;
+      cursor: pointer; color: var(--red); transition: var(--t); letter-spacing: 0.5px;
+    }
+    .lang-btn.active { background: var(--red); color: #fff; }
+    .lang-btn:hover:not(.active) { background: rgba(208,2,27,0.07); }
+
+    /* ─── TOP BAR ─── */
+    .topbar { background: var(--red); color: #fff; font-size: 0.82rem; padding: 8px 0; }
+    .topbar .container { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+    .topbar-left, .topbar-right { display: flex; align-items: center; gap: 18px; }
+    .topbar a { color: #fff; opacity: .9; }
+    .topbar a:hover { opacity: 1; }
+    .topbar i { margin-right: 4px; }
+
+    /* ─── NAVBAR ─── */
+    .navbar { background: #fff; box-shadow: 0 2px 12px rgba(0,0,0,0.08); position: sticky; top: 0; z-index: 1000; }
+    .navbar .container { display: flex; align-items: center; justify-content: space-between; padding: 12px 20px; }
+    .logo { display: flex; align-items: center; gap: 12px; }
+    .logo-icon { width: 52px; height: 52px; background: var(--red); border-radius: 50%; display: flex; align-items: center; justify-content: center; }
+    .logo-icon i { color: #fff; font-size: 1.4rem; }
+    .logo-text .brand { font-family: 'Montserrat', sans-serif; font-weight: 900; font-size: 1.1rem; color: var(--red); }
+    .logo-text .sub { font-size: 0.7rem; color: #777; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; }
+    .nav-right { display: flex; align-items: center; gap: 14px; }
+    .nav-menu { display: flex; align-items: center; gap: 2px; }
+    .nav-menu a { padding: 8px 13px; font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 0.85rem; color: #333; border-radius: 6px; transition: var(--t); }
+    .nav-menu a:hover, .nav-menu a.active { color: var(--red); background: rgba(208,2,27,0.06); }
+    .hamburger { display: none; background: none; border: none; cursor: pointer; padding: 6px; }
+    .hamburger span { display: block; width: 25px; height: 3px; background: var(--red); margin: 5px 0; border-radius: 3px; }
+
+    /* ─── HERO ─── */
+    .hero { position: relative; min-height: 100vh; display: flex; align-items: center; overflow: hidden; }
+    .hero-bg { position: absolute; inset: 0; background-image: url('images/center.jpg'); background-size: cover; background-position: center top; animation: heroZoom 12s ease-out forwards; }
+    @keyframes heroZoom { from { transform: scale(1.08); } to { transform: scale(1); } }
+    .hero-overlay { position: absolute; inset: 0; background: linear-gradient(105deg, rgba(208,2,27,0.82) 0%, rgba(120,0,15,0.70) 45%, rgba(0,0,0,0.40) 100%); }
+    .hero-content { position: relative; z-index: 2; padding: 120px 0 80px; max-width: 700px; animation: fadeUp 1s ease forwards; }
+    @keyframes fadeUp { from { opacity:0; transform:translateY(30px); } to { opacity:1; transform:translateY(0); } }
+    .hero-badge { display: inline-block; background: rgba(255,255,255,0.18); border: 1px solid rgba(255,255,255,0.4); color: #fff; font-size: 0.8rem; font-weight: 700; padding: 6px 18px; border-radius: 50px; margin-bottom: 20px; letter-spacing: 1px; text-transform: uppercase; backdrop-filter: blur(4px); }
+    .hero h1 { font-family: 'Montserrat', sans-serif; font-size: clamp(2.2rem, 5vw, 3.8rem); font-weight: 900; color: #fff; line-height: 1.15; margin-bottom: 16px; }
+    .hero h1 .highlight { color: #FFD700; }
+    .hero p { font-size: 1.1rem; color: rgba(255,255,255,0.9); line-height: 1.7; margin-bottom: 36px; max-width: 560px; }
+    .hero-btns { display: flex; gap: 16px; flex-wrap: wrap; }
+    .hero-stats { position: relative; z-index: 2; display: flex; gap: 24px; margin-top: 50px; flex-wrap: wrap; }
+    .hero-stat { background: rgba(255,255,255,0.12); backdrop-filter: blur(8px); border: 1px solid rgba(255,255,255,0.25); border-radius: var(--radius); padding: 18px 26px; text-align: center; color: #fff; }
+    .hero-stat .num { font-family: 'Montserrat', sans-serif; font-size: 2rem; font-weight: 900; }
+    .hero-stat .label { font-size: 0.78rem; opacity: .9; margin-top: 2px; }
+    .hero-scroll { position: absolute; bottom: 30px; left: 50%; transform: translateX(-50%); z-index: 2; animation: bounce 2s infinite; }
+    .hero-scroll a { color: #fff; font-size: 1.6rem; opacity: .7; }
+    @keyframes bounce { 0%,100%{transform:translateX(-50%) translateY(0)} 50%{transform:translateX(-50%) translateY(8px)} }
+
+    /* ─── MARQUEE ─── */
+    .marquee-wrap { background: var(--red); padding: 12px 0; overflow: hidden; }
+    .marquee-track { display: flex; gap: 60px; animation: marquee 22s linear infinite; width: max-content; }
+    @keyframes marquee { from{transform:translateX(0)} to{transform:translateX(-50%)} }
+    .marquee-item { display: flex; align-items: center; gap: 10px; color: #fff; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 0.88rem; white-space: nowrap; }
+    .marquee-item i { opacity: .8; }
+
+    /* ─── COURSES ─── */
+    .courses { padding: 90px 0; background: #fff; }
+    .courses-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 28px; }
+    .course-card { border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); transition: var(--t); background: #fff; cursor: pointer; }
+    .course-card:hover { transform: translateY(-6px); box-shadow: 0 12px 40px rgba(0,0,0,0.14); }
+    .course-img { height: 200px; overflow: hidden; position: relative; }
+    .course-img img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease; }
+    .course-card:hover .course-img img { transform: scale(1.08); }
+    .course-tag { position: absolute; top: 14px; left: 14px; background: var(--red); color: #fff; font-size: 0.75rem; font-weight: 700; padding: 4px 12px; border-radius: 50px; font-family: 'Montserrat', sans-serif; }
+    .course-body { padding: 22px; }
+    .course-icon { width: 48px; height: 48px; background: rgba(208,2,27,0.08); border-radius: 12px; display: flex; align-items: center; justify-content: center; margin-bottom: 14px; }
+    .course-icon i { color: var(--red); font-size: 1.3rem; }
+    .course-body h3 { font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 1.05rem; margin-bottom: 8px; }
+    .course-body p { font-size: 0.88rem; color: var(--gray-text); line-height: 1.65; margin-bottom: 16px; }
+    .course-meta { display: flex; gap: 14px; font-size: 0.78rem; color: var(--gray-text); border-top: 1px solid #f0f0f0; padding-top: 14px; flex-wrap: wrap; }
+    .course-meta span { display: flex; align-items: center; gap: 5px; }
+    .course-meta i { color: var(--red); }
+
+    /* ─── CERTIFICATES ─── */
+    .certificates { padding: 80px 0; background: var(--gray-bg); }
+    .cert-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(155px, 1fr)); gap: 20px; }
+    .cert-card { background: #fff; border-radius: var(--radius); padding: 28px 16px; text-align: center; box-shadow: 0 2px 12px rgba(0,0,0,0.06); transition: var(--t); }
+    .cert-card:hover { transform: translateY(-4px); box-shadow: 0 8px 28px rgba(208,2,27,0.12); border-bottom: 3px solid var(--red); }
+    .cert-card i { font-size: 2.2rem; color: var(--red); margin-bottom: 12px; }
+    .cert-card h4 { font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 1.1rem; margin-bottom: 4px; }
+    .cert-card p { font-size: 0.8rem; color: var(--gray-text); }
+
+    /* ─── WHY US ─── */
+    .why-us { padding: 90px 0; }
+    .why-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+    .why-image { position: relative; border-radius: 20px; overflow: hidden; box-shadow: 0 16px 60px rgba(208,2,27,0.18); }
+    .why-image img { width: 100%; height: 480px; object-fit: cover; }
+    .experience-badge { position: absolute; bottom: 28px; left: 28px; background: var(--red); color: #fff; padding: 16px 24px; border-radius: 14px; text-align: center; }
+    .experience-badge .big { font-family: 'Montserrat', sans-serif; font-size: 2.4rem; font-weight: 900; line-height: 1; }
+    .experience-badge .sm { font-size: 0.82rem; margin-top: 4px; opacity: .9; }
+    .why-content h2, .why-content .section-subtitle { text-align: left; }
+    .why-content .section-subtitle { margin-bottom: 30px; }
+    .why-list { display: flex; flex-direction: column; gap: 20px; }
+    .why-item { display: flex; gap: 16px; align-items: flex-start; }
+    .why-item-icon { width: 52px; height: 52px; background: var(--red); border-radius: 14px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: 0 4px 14px rgba(208,2,27,0.28); }
+    .why-item-icon i { color: #fff; font-size: 1.3rem; }
+    .why-item-text h4 { font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 1rem; margin-bottom: 5px; }
+    .why-item-text p { font-size: 0.88rem; color: var(--gray-text); line-height: 1.6; }
+
+    /* ─── STATS ─── */
+    .stats { background: var(--red); padding: 70px 0; }
+    .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 30px; text-align: center; }
+    .stat-item { color: #fff; }
+    .stat-num { font-family: 'Montserrat', sans-serif; font-size: 3rem; font-weight: 900; line-height: 1; margin-bottom: 8px; }
+    .stat-label { font-size: 0.9rem; opacity: .9; font-weight: 600; }
+
+    /* ─── TEACHERS ─── */
+    .teachers { padding: 90px 0; background: var(--gray-bg); }
+    .teachers-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 28px; }
+    .teacher-card { background: #fff; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); text-align: center; transition: var(--t); }
+    .teacher-card:hover { transform: translateY(-6px); }
+    .teacher-photo { height: 260px; overflow: hidden; background: #f0f0f0; position: relative; }
+    .teacher-photo img { width: 100%; height: 100%; object-fit: cover; }
+    .teacher-photo .placeholder-icon { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; }
+    .teacher-photo .placeholder-icon i { font-size: 5rem; color: #ccc; }
+    .teacher-body { padding: 20px; }
+    .teacher-body h4 { font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 1rem; margin-bottom: 4px; }
+    .teacher-role { font-size: 0.82rem; color: var(--red); font-weight: 600; margin-bottom: 10px; }
+    .teacher-stars { color: #FFB800; font-size: 0.85rem; margin-bottom: 10px; }
+    .teacher-social { display: flex; justify-content: center; gap: 10px; }
+    .teacher-social a { width: 32px; height: 32px; background: var(--gray-bg); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 0.8rem; color: var(--gray-text); transition: var(--t); }
+    .teacher-social a:hover { background: var(--red); color: #fff; }
+
+    /* ─── VIDEO ─── */
+    .video-section { padding: 90px 0; }
+    .video-wrapper { max-width: 900px; margin: 0 auto; border-radius: 20px; overflow: hidden; box-shadow: 0 20px 60px rgba(0,0,0,0.15); }
+    .video-placeholder { width: 100%; aspect-ratio: 16/9; background: #1a0005; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px; cursor: pointer; position: relative; }
+    .video-placeholder img.video-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .4; }
+    .play-btn { width: 80px; height: 80px; background: #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; z-index: 1; transition: var(--t); box-shadow: 0 0 0 16px rgba(255,255,255,0.15); }
+    .play-btn:hover { transform: scale(1.1); }
+    .play-btn i { color: var(--red); font-size: 1.8rem; margin-left: 5px; }
+    .video-title { color: #fff; font-family: 'Montserrat', sans-serif; font-size: 1.3rem; font-weight: 700; z-index: 1; text-align: center; padding: 0 20px; }
+    .video-modal { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.85); z-index: 9999; align-items: center; justify-content: center; }
+    .video-modal.active { display: flex; }
+    .video-modal iframe { width: min(860px,90vw); height: min(484px,50vw); border: none; border-radius: 12px; }
+    .modal-close { position: absolute; top: 20px; right: 24px; color: #fff; font-size: 2rem; cursor: pointer; background: none; border: none; }
+
+    /* ─── GALLERY ─── */
+    .gallery { padding: 90px 0; background: var(--gray-bg); }
+    .gallery-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 16px; }
+    .gallery-item { border-radius: 10px; overflow: hidden; position: relative; cursor: pointer; }
+    .gallery-item:first-child { grid-column: span 2; grid-row: span 2; }
+    .gallery-item img { width: 100%; height: 100%; object-fit: cover; min-height: 200px; transition: transform .4s ease; }
+    .gallery-item:first-child img { min-height: 400px; }
+    .gallery-item:hover img { transform: scale(1.06); }
+    .gallery-overlay { position: absolute; inset: 0; background: rgba(208,2,27,0.55); display: flex; align-items: center; justify-content: center; opacity: 0; transition: var(--t); }
+    .gallery-item:hover .gallery-overlay { opacity: 1; }
+    .gallery-overlay i { color: #fff; font-size: 2rem; }
+
+    /* ─── TESTIMONIALS ─── */
+    .testimonials { padding: 90px 0; }
+    .testimonial-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px,1fr)); gap: 24px; }
+    .testimonial-card { background: var(--gray-bg); border-radius: var(--radius); padding: 28px; transition: var(--t); border-top: 4px solid transparent; }
+    .testimonial-card:hover { border-top-color: var(--red); box-shadow: var(--shadow); transform: translateY(-4px); }
+    .testimonial-stars { color: #FFB800; margin-bottom: 14px; }
+    .testimonial-text { font-size: 0.92rem; line-height: 1.7; color: #444; margin-bottom: 20px; font-style: italic; }
+    .testimonial-author { display: flex; align-items: center; gap: 12px; }
+    .author-avatar { width: 46px; height: 46px; background: var(--red); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #fff; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 1.1rem; flex-shrink: 0; }
+    .author-info h5 { font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 0.92rem; }
+    .author-info span { font-size: 0.8rem; color: var(--gray-text); }
+
+    /* ─── REGISTRATION ─── */
+    .registration { padding: 90px 0; background: var(--red); position: relative; overflow: hidden; }
+    .registration::before { content:''; position:absolute; top:-50%; right:-10%; width:500px; height:500px; background:rgba(255,255,255,0.05); border-radius:50%; }
+    .reg-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; position: relative; z-index: 1; }
+    .reg-text h2 { font-family: 'Montserrat', sans-serif; font-size: 2rem; font-weight: 900; color: #fff; margin-bottom: 14px; }
+    .reg-text p { color: rgba(255,255,255,0.88); line-height: 1.7; margin-bottom: 24px; }
+    .reg-benefits { display: flex; flex-direction: column; gap: 12px; }
+    .reg-benefits li { display: flex; align-items: center; gap: 10px; color: rgba(255,255,255,0.9); font-size: 0.9rem; }
+    .reg-benefits li i { color: #FFD700; }
+    .reg-form { background: #fff; border-radius: 20px; padding: 36px; box-shadow: 0 16px 50px rgba(0,0,0,0.2); }
+    .reg-form h3 { font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 1.3rem; color: var(--red); margin-bottom: 24px; text-align: center; }
+    .form-group { margin-bottom: 16px; }
+    .form-group input, .form-group select, .form-group textarea { width: 100%; padding: 13px 16px; border: 2px solid #eee; border-radius: 10px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; color: #333; outline: none; transition: var(--t); background: #fafafa; }
+    .form-group input:focus, .form-group select:focus, .form-group textarea:focus { border-color: var(--red); background: #fff; }
+    .form-submit { width: 100%; padding: 14px; background: var(--red); color: #fff; border: none; border-radius: 10px; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 1rem; cursor: pointer; transition: var(--t); }
+    .form-submit:hover { background: var(--red-dark); transform: translateY(-2px); }
+
+    /* ─── NEWS ─── */
+    .news { padding: 90px 0; background: var(--gray-bg); }
+    .news-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px,1fr)); gap: 28px; }
+    .news-card { background: #fff; border-radius: var(--radius); overflow: hidden; box-shadow: 0 2px 12px rgba(0,0,0,0.06); transition: var(--t); }
+    .news-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+    .news-img { height: 200px; overflow: hidden; }
+    .news-img img { width: 100%; height: 100%; object-fit: cover; transition: transform .4s ease; }
+    .news-card:hover .news-img img { transform: scale(1.06); }
+    .news-body { padding: 20px; }
+    .news-date { font-size: 0.78rem; color: var(--red); font-weight: 600; margin-bottom: 8px; display: flex; align-items: center; gap: 5px; }
+    .news-body h4 { font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 0.98rem; margin-bottom: 10px; line-height: 1.5; }
+    .news-body p { font-size: 0.85rem; color: var(--gray-text); line-height: 1.6; margin-bottom: 14px; }
+    .read-more { font-size: 0.82rem; color: var(--red); font-weight: 700; display: flex; align-items: center; gap: 5px; transition: var(--t); }
+    .read-more:hover { gap: 10px; }
+
+    /* ─── MAP & FOOTER ─── */
+    .map-section iframe { width: 100%; height: 420px; border: none; display: block; }
+    .footer { background: #111; color: #ccc; padding: 70px 0 0; }
+    .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1.5fr; gap: 40px; padding-bottom: 50px; }
+    .footer-brand .logo-text .brand { color: #fff; font-size: 1.3rem; }
+    .footer-brand .logo-text .sub { color: #aaa; }
+    .footer-desc { font-size: 0.88rem; color: #999; line-height: 1.7; margin: 16px 0; }
+    .footer-social { display: flex; gap: 10px; }
+    .footer-social a { width: 38px; height: 38px; background: rgba(255,255,255,0.08); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #ccc; transition: var(--t); }
+    .footer-social a:hover { background: var(--red); color: #fff; }
+    .footer-col h5 { font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 1rem; color: #fff; margin-bottom: 18px; position: relative; padding-bottom: 10px; }
+    .footer-col h5::after { content:''; position: absolute; bottom: 0; left: 0; width: 30px; height: 3px; background: var(--red); border-radius: 2px; }
+    .footer-links { display: flex; flex-direction: column; gap: 10px; }
+    .footer-links a { font-size: 0.88rem; color: #999; transition: var(--t); }
+    .footer-links a:hover { color: #fff; padding-left: 4px; }
+    .footer-contact { display: flex; flex-direction: column; gap: 14px; }
+    .footer-contact li { display: flex; align-items: flex-start; gap: 12px; font-size: 0.88rem; color: #999; }
+    .footer-contact li i { color: var(--red); margin-top: 2px; width: 16px; flex-shrink: 0; }
+    .footer-contact li a { color: #999; }
+    .footer-contact li a:hover { color: #fff; }
+    .footer-bottom { border-top: 1px solid rgba(255,255,255,0.08); padding: 20px 0; text-align: center; font-size: 0.82rem; color: #666; }
+    .footer-bottom span { color: var(--red); }
+
+    /* ─── FLOATING ─── */
+    .float-phone { position: fixed; bottom: 90px; right: 24px; z-index: 900; }
+    .float-phone a { display: flex; align-items: center; gap: 10px; background: var(--red); color: #fff; padding: 12px 20px 12px 14px; border-radius: 50px; box-shadow: 0 4px 20px rgba(208,2,27,0.4); font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 0.9rem; animation: pulse 2.5s infinite; }
+    @keyframes pulse { 0%,100%{box-shadow:0 4px 20px rgba(208,2,27,0.4)} 50%{box-shadow:0 4px 36px rgba(208,2,27,0.65)} }
+    .float-zalo { position: fixed; bottom: 24px; right: 24px; z-index: 900; }
+    .float-zalo a { display: flex; align-items: center; justify-content: center; width: 52px; height: 52px; background: #0068FF; border-radius: 50%; color: #fff; font-weight: 900; font-size: 1rem; box-shadow: 0 4px 16px rgba(0,104,255,0.4); font-family: 'Montserrat', sans-serif; }
+    .back-to-top { position: fixed; bottom: 155px; right: 24px; z-index: 900; opacity: 0; pointer-events: none; transition: var(--t); }
+    .back-to-top.visible { opacity: 1; pointer-events: all; }
+    .back-to-top a { display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; background: rgba(0,0,0,0.5); border-radius: 50%; color: #fff; }
+
+    /* ─── RESPONSIVE ─── */
+    @media (max-width: 992px) {
+      .why-grid, .reg-inner { grid-template-columns: 1fr; }
+      .stats-grid { grid-template-columns: repeat(2,1fr); }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+      .gallery-grid { grid-template-columns: repeat(2,1fr); }
+      .gallery-item:first-child { grid-column: span 2; }
+    }
+    @media (max-width: 768px) {
+      .topbar { display: none; }
+      .nav-menu { display: none; flex-direction: column; position: absolute; top: 100%; left: 0; right: 0; background: #fff; box-shadow: 0 8px 24px rgba(0,0,0,0.1); padding: 12px 20px; }
+      .nav-menu.open { display: flex; }
+      .hamburger { display: block; }
+      .navbar .container { flex-wrap: wrap; position: relative; }
+      .section-title { font-size: 1.6rem; }
+      .hero h1 { font-size: 2rem; }
+      .hero-stats { gap: 14px; }
+      .stats-grid { grid-template-columns: repeat(2,1fr); }
+      .footer-grid { grid-template-columns: 1fr; }
+      .cert-grid { grid-template-columns: repeat(3,1fr); }
+    }
+    @media (max-width: 480px) {
+      .cert-grid { grid-template-columns: repeat(2,1fr); }
+      .hero-btns { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="container">
+    <div class="topbar-left">
+      <span><i class="fas fa-clock"></i> <span data-vi="Mở cửa 7:00 – 22:00, Thứ 2 – Chủ nhật" data-en="Open 7:00 AM – 10:00 PM, Mon – Sun">Mở cửa 7:00 – 22:00, Thứ 2 – Chủ nhật</span></span>
+      <span><i class="fas fa-map-marker-alt"></i> <span data-vi="Số 13 Nguyễn Tất Thành, Long Xuyên, An Giang" data-en="No. 13 Nguyen Tat Thanh, Long Xuyen, An Giang">Số 13 Nguyễn Tất Thành, Long Xuyên, An Giang</span></span>
+    </div>
+    <div class="topbar-right">
+      <a href="tel:0971167593"><i class="fas fa-phone"></i> 0971.167.593</a>
+      <a href="#"><i class="fab fa-facebook-f"></i> Facebook</a>
+      <a href="https://zalo.me/0971167593"><i class="fas fa-comment"></i> Zalo</a>
+    </div>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="container">
+    <a class="logo" href="#home">
+      <div class="logo-icon"><i class="fas fa-book-open"></i></div>
+      <div class="logo-text">
+        <div class="brand">ANH TRÍ VIỆT</div>
+        <div class="sub">Fly Up Learning</div>
+      </div>
+    </a>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="#home" class="active" data-vi="Trang Chủ" data-en="Home">Trang Chủ</a></li>
+      <li><a href="#courses" data-vi="Khóa Học" data-en="Courses">Khóa Học</a></li>
+      <li><a href="#certificates" data-vi="Chứng Chỉ" data-en="Certificates">Chứng Chỉ</a></li>
+      <li><a href="#why-us" data-vi="Về Chúng Tôi" data-en="About Us">Về Chúng Tôi</a></li>
+      <li><a href="#teachers" data-vi="Giáo Viên" data-en="Teachers">Giáo Viên</a></li>
+      <li><a href="#gallery" data-vi="Hình Ảnh" data-en="Gallery">Hình Ảnh</a></li>
+      <li><a href="#contact" data-vi="Liên Hệ" data-en="Contact">Liên Hệ</a></li>
+    </ul>
+    <div class="nav-right">
+      <!-- LANGUAGE TOGGLE -->
+      <div class="lang-toggle" id="langToggle">
+        <button class="lang-btn active" onclick="setLang('vi')" id="btnVI">VI</button>
+        <button class="lang-btn" onclick="setLang('en')" id="btnEN">EN</button>
+      </div>
+      <a href="#contact" class="btn btn-red" id="navCta"
+         data-vi="Đăng Ký Học Thử" data-en="Free Trial Class">Đăng Ký Học Thử</a>
+      <button class="hamburger" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-badge" data-vi="✓ Được cấp phép bởi Sở GD&ĐT An Giang" data-en="✓ Licensed by An Giang Dept. of Education">✓ Được cấp phép bởi Sở GD&ĐT An Giang</div>
+      <h1 data-vi="Nâng Tầm <span class='highlight'>Tiếng Anh</span><br/>Mở Ra Tương Lai" data-en="Elevate Your <span class='highlight'>English</span><br/>Open New Horizons">Nâng Tầm <span class="highlight">Tiếng Anh</span><br/>Mở Ra Tương Lai</h1>
+      <p data-vi="Trung Tâm Ngoại Ngữ Anh Trí Việt – đào tạo Anh Văn toàn diện từ Mầm Non đến người đi làm. Giáo viên giàu kinh nghiệm, phương pháp hiện đại, cam kết đầu ra." data-en="Anh Tri Viet Language Center – comprehensive English training from Kindergarten to working adults. Experienced teachers, modern methods, and guaranteed results.">Trung Tâm Ngoại Ngữ Anh Trí Việt – đào tạo Anh Văn toàn diện từ Mầm Non đến người đi làm. Giáo viên giàu kinh nghiệm, phương pháp hiện đại, cam kết đầu ra.</p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn btn-red" data-vi="<i class='fas fa-pen'></i> &nbsp;Đăng Ký Học Thử Miễn Phí" data-en="<i class='fas fa-pen'></i> &nbsp;Register Free Trial"><i class="fas fa-pen"></i> &nbsp;Đăng Ký Học Thử Miễn Phí</a>
+        <a href="#courses" class="btn btn-white" data-vi="<i class='fas fa-book'></i> &nbsp;Xem Khóa Học" data-en="<i class='fas fa-book'></i> &nbsp;View Courses"><i class="fas fa-book"></i> &nbsp;Xem Khóa Học</a>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat"><div class="num">1000+</div><div class="label" data-vi="Học Viên" data-en="Students">Học Viên</div></div>
+      <div class="hero-stat"><div class="num">10+</div><div class="label" data-vi="Năm Kinh Nghiệm" data-en="Years Experience">Năm Kinh Nghiệm</div></div>
+      <div class="hero-stat"><div class="num">98%</div><div class="label" data-vi="Đạt Mục Tiêu" data-en="Goal Achievement">Đạt Mục Tiêu</div></div>
+      <div class="hero-stat"><div class="num">20+</div><div class="label" data-vi="Giáo Viên" data-en="Teachers">Giáo Viên</div></div>
+    </div>
+  </div>
+  <div class="hero-scroll"><a href="#courses"><i class="fas fa-chevron-down"></i></a></div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-wrap">
+  <div class="marquee-track">
+    <span class="marquee-item"><i class="fas fa-star"></i> <span data-vi="Mầm Non" data-en="Kindergarten">Mầm Non</span></span>
+    <span class="marquee-item"><i class="fas fa-star"></i> <span data-vi="Tiểu Học" data-en="Primary School">Tiểu Học</span></span>
+    <span class="marquee-item"><i class="fas fa-star"></i> <span data-vi="Thiếu Niên" data-en="Teenagers">Thiếu Niên</span></span>
+    <span class="marquee-item"><i class="fas fa-star"></i> Cambridge</span>
+    <span class="marquee-item"><i class="fas fa-star"></i> IELTS</span>
+    <span class="marquee-item"><i class="fas fa-star"></i> TOEIC</span>
+    <span class="marquee-item"><i class="fas fa-star"></i> <span data-vi="Giao Tiếp" data-en="Communication">Giao Tiếp</span></span>
+    <span class="marquee-item"><i class="fas fa-star"></i> <span data-vi="Người Đi Làm" data-en="Working Adults">Người Đi Làm</span></span>
+    <span class="marquee-item"><i class="fas fa-star"></i> KET / PET</span>
+    <span class="marquee-item"><i class="fas fa-star"></i> <span data-vi="Mầm Non" data-en="Kindergarten">Mầm Non</span></span>
+    <span class="marquee-item"><i class="fas fa-star"></i> <span data-vi="Tiểu Học" data-en="Primary School">Tiểu Học</span></span>
+    <span class="marquee-item"><i class="fas fa-star"></i> <span data-vi="Thiếu Niên" data-en="Teenagers">Thiếu Niên</span></span>
+    <span class="marquee-item"><i class="fas fa-star"></i> Cambridge</span>
+    <span class="marquee-item"><i class="fas fa-star"></i> IELTS</span>
+    <span class="marquee-item"><i class="fas fa-star"></i> TOEIC</span>
+    <span class="marquee-item"><i class="fas fa-star"></i> <span data-vi="Giao Tiếp" data-en="Communication">Giao Tiếp</span></span>
+    <span class="marquee-item"><i class="fas fa-star"></i> <span data-vi="Người Đi Làm" data-en="Working Adults">Người Đi Làm</span></span>
+    <span class="marquee-item"><i class="fas fa-star"></i> KET / PET</span>
+  </div>
+</div>
+
+<!-- COURSES -->
+<section class="courses" id="courses">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title"><span data-vi="Chương Trình" data-en="Our">Chương Trình</span> <span data-vi="Đào Tạo" data-en="Programs">Đào Tạo</span></h2>
+      <p class="section-subtitle" data-vi="Đa dạng cấp độ – từ bé mầm non đến người đi làm – với lộ trình học rõ ràng và cam kết đầu ra cụ thể." data-en="Diverse levels – from kindergartners to working professionals – with clear learning pathways and guaranteed outcomes.">Đa dạng cấp độ – từ bé mầm non đến người đi làm – với lộ trình học rõ ràng và cam kết đầu ra cụ thể.</p>
+    </div>
+    <div class="courses-grid">
+      <div class="course-card">
+        <div class="course-img">
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=400&q=80" alt="Mầm Non" loading="lazy"/>
+          <span class="course-tag" data-vi="3 – 5 tuổi" data-en="Ages 3–5">3 – 5 tuổi</span>
+        </div>
+        <div class="course-body">
+          <div class="course-icon"><i class="fas fa-baby"></i></div>
+          <h3 data-vi="Tiếng Anh Mầm Non" data-en="Kindergarten English">Tiếng Anh Mầm Non</h3>
+          <p data-vi="Phát triển ngôn ngữ qua trò chơi, âm nhạc và hoạt động sáng tạo. Xây nền tảng phát âm chuẩn từ sớm." data-en="Language development through games, music and creative activities. Build accurate pronunciation foundations early.">Phát triển ngôn ngữ qua trò chơi, âm nhạc và hoạt động sáng tạo. Xây nền tảng phát âm chuẩn từ sớm.</p>
+          <div class="course-meta">
+            <span><i class="fas fa-clock"></i> <span data-vi="2 buổi/tuần" data-en="2 sessions/week">2 buổi/tuần</span></span>
+            <span><i class="fas fa-users"></i> <span data-vi="Lớp ≤12 học viên" data-en="Max 12 students">Lớp ≤12 học viên</span></span>
+          </div>
+        </div>
+      </div>
+      <div class="course-card">
+        <div class="course-img">
+          <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=400&q=80" alt="Tiểu Học" loading="lazy"/>
+          <span class="course-tag" data-vi="6 – 11 tuổi" data-en="Ages 6–11">6 – 11 tuổi</span>
+        </div>
+        <div class="course-body">
+          <div class="course-icon"><i class="fas fa-pencil-alt"></i></div>
+          <h3 data-vi="Tiếng Anh Tiểu Học" data-en="Primary School English">Tiếng Anh Tiểu Học</h3>
+          <p data-vi="Củng cố 4 kỹ năng Nghe – Nói – Đọc – Viết, kết hợp chương trình Cambridge Starters, Movers, Flyers." data-en="Strengthen all 4 skills: Listening, Speaking, Reading, Writing, combined with Cambridge Starters, Movers, Flyers.">Củng cố 4 kỹ năng Nghe – Nói – Đọc – Viết, kết hợp chương trình Cambridge Starters, Movers, Flyers.</p>
+          <div class="course-meta">
+            <span><i class="fas fa-clock"></i> <span data-vi="2–3 buổi/tuần" data-en="2–3 sessions/week">2–3 buổi/tuần</span></span>
+            <span><i class="fas fa-trophy"></i> Cambridge ready</span>
+          </div>
+        </div>
+      </div>
+      <div class="course-card">
+        <div class="course-img">
+          <img src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc?w=400&q=80" alt="Thiếu Niên" loading="lazy"/>
+          <span class="course-tag" data-vi="12 – 17 tuổi" data-en="Ages 12–17">12 – 17 tuổi</span>
+        </div>
+        <div class="course-body">
+          <div class="course-icon"><i class="fas fa-graduation-cap"></i></div>
+          <h3 data-vi="Tiếng Anh Thiếu Niên" data-en="Teen English">Tiếng Anh Thiếu Niên</h3>
+          <p data-vi="Chuẩn bị tốt cho thi cử THCS, THPT. Luyện KET, PET và định hướng IELTS sớm." data-en="Prepare for middle and high school exams. Practice KET, PET and early IELTS preparation.">Chuẩn bị tốt cho thi cử THCS, THPT. Luyện KET, PET và định hướng IELTS sớm.</p>
+          <div class="course-meta">
+            <span><i class="fas fa-clock"></i> <span data-vi="3 buổi/tuần" data-en="3 sessions/week">3 buổi/tuần</span></span>
+            <span><i class="fas fa-star"></i> KET / PET / IELTS</span>
+          </div>
+        </div>
+      </div>
+      <div class="course-card">
+        <div class="course-img">
+          <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?w=400&q=80" alt="Giao Tiếp" loading="lazy"/>
+          <span class="course-tag" data-vi="Mọi độ tuổi" data-en="All Ages">Mọi độ tuổi</span>
+        </div>
+        <div class="course-body">
+          <div class="course-icon"><i class="fas fa-comments"></i></div>
+          <h3 data-vi="Tiếng Anh Giao Tiếp" data-en="Conversational English">Tiếng Anh Giao Tiếp</h3>
+          <p data-vi="Phá vỡ rào cản ngôn ngữ – tự tin nói tiếng Anh trong giao tiếp hàng ngày, du lịch, phỏng vấn." data-en="Break language barriers – speak English confidently in daily life, travel, and job interviews.">Phá vỡ rào cản ngôn ngữ – tự tin nói tiếng Anh trong giao tiếp hàng ngày, du lịch, phỏng vấn.</p>
+          <div class="course-meta">
+            <span><i class="fas fa-clock"></i> <span data-vi="Lịch linh hoạt" data-en="Flexible schedule">Lịch linh hoạt</span></span>
+            <span><i class="fas fa-globe"></i> <span data-vi="Phương pháp thực tiễn" data-en="Practical method">Phương pháp thực tiễn</span></span>
+          </div>
+        </div>
+      </div>
+      <div class="course-card">
+        <div class="course-img">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=400&q=80" alt="Người Đi Làm" loading="lazy"/>
+          <span class="course-tag" data-vi="Người đi làm" data-en="Professionals">Người đi làm</span>
+        </div>
+        <div class="course-body">
+          <div class="course-icon"><i class="fas fa-briefcase"></i></div>
+          <h3 data-vi="Tiếng Anh Người Đi Làm" data-en="Business English">Tiếng Anh Người Đi Làm</h3>
+          <p data-vi="Tiếng Anh chuyên ngành, kỹ năng viết email, thuyết trình và luyện TOEIC cho nhu cầu công việc." data-en="Business English, email writing, presentation skills and TOEIC preparation for professional needs.">Tiếng Anh chuyên ngành, kỹ năng viết email, thuyết trình và luyện TOEIC cho nhu cầu công việc.</p>
+          <div class="course-meta">
+            <span><i class="fas fa-clock"></i> <span data-vi="Tối & cuối tuần" data-en="Evenings & weekends">Tối & cuối tuần</span></span>
+            <span><i class="fas fa-chart-line"></i> TOEIC 500–900+</span>
+          </div>
+        </div>
+      </div>
+      <div class="course-card">
+        <div class="course-img">
+          <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=400&q=80" alt="IELTS" loading="lazy"/>
+          <span class="course-tag" data-vi="Nâng cao" data-en="Advanced">Nâng cao</span>
+        </div>
+        <div class="course-body">
+          <div class="course-icon"><i class="fas fa-certificate"></i></div>
+          <h3 data-vi="Luyện Thi IELTS" data-en="IELTS Preparation">Luyện Thi IELTS</h3>
+          <p data-vi="Lộ trình chuyên sâu từ 4.0 lên 6.5+. Luyện đủ 4 band với GV kinh nghiệm, cam kết đầu ra." data-en="Intensive pathway from 4.0 to 6.5+. Full 4-skill practice with experienced teachers and guaranteed results.">Lộ trình chuyên sâu từ 4.0 lên 6.5+. Luyện đủ 4 band với GV kinh nghiệm, cam kết đầu ra.</p>
+          <div class="course-meta">
+            <span><i class="fas fa-clock"></i> <span data-vi="3–4 buổi/tuần" data-en="3–4 sessions/week">3–4 buổi/tuần</span></span>
+            <span><i class="fas fa-bullseye"></i> <span data-vi="Cam kết Band 6.5+" data-en="Guaranteed Band 6.5+">Cam kết Band 6.5+</span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATES -->
+<section class="certificates" id="certificates">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title"><span data-vi="Chứng Chỉ" data-en="International">Chứng Chỉ</span> <span data-vi="Quốc Tế" data-en="Certificates">Quốc Tế</span></h2>
+      <p class="section-subtitle" data-vi="Anh Trí Việt ôn luyện và hỗ trợ học viên đạt các chứng chỉ quốc tế được công nhận toàn cầu." data-en="Anh Tri Viet prepares and supports students to achieve globally recognized international certificates.">Anh Trí Việt ôn luyện và hỗ trợ học viên đạt các chứng chỉ quốc tế được công nhận toàn cầu.</p>
+    </div>
+    <div class="cert-grid">
+      <div class="cert-card"><i class="fas fa-star-of-life"></i><h4>Starters</h4><p>Cambridge Young Learners</p></div>
+      <div class="cert-card"><i class="fas fa-star"></i><h4>Movers</h4><p>Cambridge Young Learners</p></div>
+      <div class="cert-card"><i class="fas fa-star-half-alt"></i><h4>Flyers</h4><p>Cambridge Young Learners</p></div>
+      <div class="cert-card"><i class="fas fa-key"></i><h4>KET (A2)</h4><p>Cambridge Key English</p></div>
+      <div class="cert-card"><i class="fas fa-award"></i><h4>PET (B1)</h4><p>Cambridge Preliminary</p></div>
+      <div class="cert-card"><i class="fas fa-globe-americas"></i><h4>IELTS</h4><p data-vi="Band 5.0 – 8.0+" data-en="Band 5.0 – 8.0+">Band 5.0 – 8.0+</p></div>
+      <div class="cert-card"><i class="fas fa-chart-bar"></i><h4>TOEIC</h4><p data-vi="Điểm 500 – 990" data-en="Score 500 – 990">Điểm 500 – 990</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="why-us" id="why-us">
+  <div class="container">
+    <div class="why-grid">
+      <div class="why-image">
+        <img src="images/center.jpg" alt="Trung tâm Anh Trí Việt"
+             onerror="this.src='https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=600&q=80'" loading="lazy"/>
+        <div class="experience-badge">
+          <div class="big">10+</div>
+          <div class="sm" data-vi="Năm Kinh Nghiệm" data-en="Years Experience">Năm Kinh Nghiệm</div>
+        </div>
+      </div>
+      <div class="why-content">
+        <h2 class="section-title" data-vi="Tại Sao Chọn <span>Anh Trí Việt?</span>" data-en="Why Choose <span>Anh Tri Viet?</span>">Tại Sao Chọn <span>Anh Trí Việt?</span></h2>
+        <p class="section-subtitle" data-vi="Chúng tôi không chỉ dạy tiếng Anh – chúng tôi xây dựng nền tảng tự tin cho tương lai của con bạn." data-en="We don't just teach English – we build a confident foundation for your child's future.">Chúng tôi không chỉ dạy tiếng Anh – chúng tôi xây dựng nền tảng tự tin cho tương lai của con bạn.</p>
+        <ul class="why-list">
+          <li class="why-item">
+            <div class="why-item-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+            <div class="why-item-text">
+              <h4 data-vi="Giáo Viên Giàu Kinh Nghiệm" data-en="Experienced Teachers">Giáo Viên Giàu Kinh Nghiệm</h4>
+              <p data-vi="100% giáo viên có chứng chỉ chuyên môn, nhiều năm giảng dạy, nhiệt tình và tận tâm." data-en="100% of our teachers hold professional certifications, with years of dedicated teaching experience.">100% giáo viên có chứng chỉ chuyên môn, nhiều năm giảng dạy, nhiệt tình và tận tâm.</p>
+            </div>
+          </li>
+          <li class="why-item">
+            <div class="why-item-icon"><i class="fas fa-laptop"></i></div>
+            <div class="why-item-text">
+              <h4 data-vi="Phương Pháp Hiện Đại" data-en="Modern Methodology">Phương Pháp Hiện Đại</h4>
+              <p data-vi="Kết hợp công nghệ, học liệu chuẩn quốc tế, phương pháp giao tiếp thực tiễn." data-en="Combining technology, internationally standardized materials, and practical communication methods.">Kết hợp công nghệ, học liệu chuẩn quốc tế, phương pháp giao tiếp thực tiễn.</p>
+            </div>
+          </li>
+          <li class="why-item">
+            <div class="why-item-icon"><i class="fas fa-users"></i></div>
+            <div class="why-item-text">
+              <h4 data-vi="Lớp Học Nhỏ, Sát Sao" data-en="Small Classes, Personal Attention">Lớp Học Nhỏ, Sát Sao</h4>
+              <p data-vi="Mỗi lớp tối đa 12–15 học viên, giáo viên theo dõi sát tiến độ từng em." data-en="Maximum 12–15 students per class. Teachers closely monitor each student's progress.">Mỗi lớp tối đa 12–15 học viên, giáo viên theo dõi sát tiến độ từng em.</p>
+            </div>
+          </li>
+          <li class="why-item">
+            <div class="why-item-icon"><i class="fas fa-shield-alt"></i></div>
+            <div class="why-item-text">
+              <h4 data-vi="Cam Kết Đầu Ra" data-en="Guaranteed Results">Cam Kết Đầu Ra</h4>
+              <p data-vi="Học lại miễn phí nếu chưa đạt mục tiêu. Phụ huynh yên tâm đầu tư." data-en="Free re-enrollment if goals are not met. Parents can invest with confidence.">Học lại miễn phí nếu chưa đạt mục tiêu. Phụ huynh yên tâm đầu tư.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-item">
+        <div class="stat-num" data-target="1000">0</div>
+        <div class="stat-label" data-vi="Học Viên Đã Đào Tạo" data-en="Students Trained">Học Viên Đã Đào Tạo</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num" data-target="10">0</div>
+        <div class="stat-label" data-vi="Năm Kinh Nghiệm" data-en="Years of Experience">Năm Kinh Nghiệm</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num" data-target="98">0</div>
+        <div class="stat-label" data-vi="% Học Viên Đạt Mục Tiêu" data-en="% Students Meet Goals">% Học Viên Đạt Mục Tiêu</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num" data-target="20">0</div>
+        <div class="stat-label" data-vi="Giáo Viên Chuyên Nghiệp" data-en="Professional Teachers">Giáo Viên Chuyên Nghiệp</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TEACHERS -->
+<section class="teachers" id="teachers">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title"><span data-vi="Đội Ngũ" data-en="Our">Đội Ngũ</span> <span data-vi="Giáo Viên" data-en="Teachers">Giáo Viên</span></h2>
+      <p class="section-subtitle" data-vi="Giáo viên tâm huyết, giàu kinh nghiệm, được đào tạo bài bản – là nền tảng chất lượng của Anh Trí Việt." data-en="Passionate, experienced and professionally trained teachers are the quality foundation of Anh Tri Viet.">Giáo viên tâm huyết, giàu kinh nghiệm, được đào tạo bài bản – là nền tảng chất lượng của Anh Trí Việt.</p>
+    </div>
+    <div class="teachers-grid">
+      <div class="teacher-card">
+        <div class="teacher-photo">
+          <img src="images/teacher1.jpg" alt="Teacher" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"/>
+          <div class="placeholder-icon" style="display:none"><i class="fas fa-user-tie"></i></div>
+        </div>
+        <div class="teacher-body">
+          <h4>Nguyễn Thị Lan Anh</h4>
+          <div class="teacher-role" data-vi="Trưởng Bộ Phận Học Thuật" data-en="Head of Academic Affairs">Trưởng Bộ Phận Học Thuật</div>
+          <div class="teacher-stars">★★★★★</div>
+          <div class="teacher-social"><a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fas fa-envelope"></i></a></div>
+        </div>
+      </div>
+      <div class="teacher-card">
+        <div class="teacher-photo">
+          <img src="images/teacher2.jpg" alt="Teacher" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"/>
+          <div class="placeholder-icon" style="display:none"><i class="fas fa-user-tie"></i></div>
+        </div>
+        <div class="teacher-body">
+          <h4>Trần Minh Khoa</h4>
+          <div class="teacher-role" data-vi="Giáo Viên IELTS & TOEIC" data-en="IELTS & TOEIC Teacher">Giáo Viên IELTS & TOEIC</div>
+          <div class="teacher-stars">★★★★★</div>
+          <div class="teacher-social"><a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fas fa-envelope"></i></a></div>
+        </div>
+      </div>
+      <div class="teacher-card">
+        <div class="teacher-photo">
+          <img src="images/teacher3.jpg" alt="Teacher" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"/>
+          <div class="placeholder-icon" style="display:none"><i class="fas fa-user-tie"></i></div>
+        </div>
+        <div class="teacher-body">
+          <h4>Lê Thị Hồng Nhung</h4>
+          <div class="teacher-role" data-vi="GV Mầm Non & Tiểu Học" data-en="Kindergarten & Primary Teacher">GV Mầm Non & Tiểu Học</div>
+          <div class="teacher-stars">★★★★½</div>
+          <div class="teacher-social"><a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fas fa-envelope"></i></a></div>
+        </div>
+      </div>
+      <div class="teacher-card">
+        <div class="teacher-photo">
+          <img src="images/teacher4.jpg" alt="Teacher" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"/>
+          <div class="placeholder-icon" style="display:none"><i class="fas fa-user-tie"></i></div>
+        </div>
+        <div class="teacher-body">
+          <h4>Phạm Văn Hùng</h4>
+          <div class="teacher-role" data-vi="GV Giao Tiếp & Thiếu Niên" data-en="Communication & Teen Teacher">GV Giao Tiếp & Thiếu Niên</div>
+          <div class="teacher-stars">★★★★★</div>
+          <div class="teacher-social"><a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fas fa-envelope"></i></a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VIDEO -->
+<section class="video-section" id="video">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title"><span data-vi="Video" data-en="Introduction">Video</span> <span data-vi="Giới Thiệu" data-en="Video">Giới Thiệu</span></h2>
+      <p class="section-subtitle" data-vi="Khám phá không gian học tập hiện đại và phương pháp giảng dạy độc đáo tại Anh Trí Việt." data-en="Discover the modern learning environment and unique teaching methods at Anh Tri Viet.">Khám phá không gian học tập hiện đại và phương pháp giảng dạy độc đáo tại Anh Trí Việt.</p>
+    </div>
+    <div class="video-wrapper">
+      <div class="video-placeholder" onclick="openVideoModal()">
+        <img class="video-bg" src="images/center.jpg" alt="Video"
+             onerror="this.src='https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=900&q=80'"/>
+        <div class="play-btn"><i class="fas fa-play"></i></div>
+        <div class="video-title" data-vi="Trung Tâm Ngoại Ngữ Anh Trí Việt – Fly Up Learning" data-en="Anh Tri Viet Language Center – Fly Up Learning">Trung Tâm Ngoại Ngữ Anh Trí Việt – Fly Up Learning</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VIDEO MODAL -->
+<div class="video-modal" id="videoModal">
+  <button class="modal-close" onclick="closeVideoModal()">&times;</button>
+  <iframe id="videoIframe" src="" allowfullscreen allow="autoplay; encrypted-media"></iframe>
+</div>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title"><span data-vi="Hình Ảnh" data-en="Our">Hình Ảnh</span> <span data-vi="Trung Tâm" data-en="Gallery">Trung Tâm</span></h2>
+      <p class="section-subtitle" data-vi="Không gian học tập thân thiện, trang thiết bị hiện đại tại Anh Trí Việt." data-en="A friendly learning environment with modern facilities at Anh Tri Viet.">Không gian học tập thân thiện, trang thiết bị hiện đại tại Anh Trí Việt.</p>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="images/center.jpg" alt="Trung tâm"
+             onerror="this.src='https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=600&q=80'" loading="lazy"/>
+        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=400&q=80" alt="Lớp học" loading="lazy"/>
+        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc?w=400&q=80" alt="Học viên" loading="lazy"/>
+        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=400&q=80" alt="Lớp học" loading="lazy"/>
+        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?w=400&q=80" alt="Hoạt động" loading="lazy"/>
+        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title"><span data-vi="Học Viên" data-en="What Students">Học Viên</span> <span data-vi="Nói Gì?" data-en="Say">Nói Gì?</span></h2>
+      <p class="section-subtitle" data-vi="Hơn 1000 học viên tin tưởng – họ chia sẻ gì về hành trình học tiếng Anh tại Anh Trí Việt." data-en="Over 1,000 students trust us – here's what they say about their English learning journey at Anh Tri Viet.">Hơn 1000 học viên tin tưởng – họ chia sẻ gì về hành trình học tiếng Anh tại Anh Trí Việt.</p>
+    </div>
+    <div class="testimonial-grid">
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text" data-vi='"Con tôi học tại đây từ lớp 1, bây giờ lên lớp 5 đã đạt Movers. Giáo viên rất yêu trẻ, phụ huynh hoàn toàn yên tâm gửi con."' data-en='"My child has been studying here since Grade 1, and is now in Grade 5 having passed Movers. The teachers really love children – parents can trust the center completely."'>"Con tôi học tại đây từ lớp 1, bây giờ lên lớp 5 đã đạt Movers. Giáo viên rất yêu trẻ, phụ huynh hoàn toàn yên tâm gửi con."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">L</div>
+          <div class="author-info">
+            <h5>Nguyễn Thị Lan</h5>
+            <span data-vi="Phụ huynh học sinh" data-en="Parent of a student">Phụ huynh học sinh</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text" data-vi='"Học IELTS 3 tháng tại Anh Trí Việt, tôi từ 5.0 lên 6.5. Thầy cô hỗ trợ rất nhiệt tình, tài liệu đầy đủ, lịch học linh hoạt."' data-en='"After 3 months of IELTS study at Anh Tri Viet, I went from 5.0 to 6.5. Teachers are very supportive, materials are thorough, and the schedule is flexible."'>"Học IELTS 3 tháng tại Anh Trí Việt, tôi từ 5.0 lên 6.5. Thầy cô hỗ trợ rất nhiệt tình, tài liệu đầy đủ, lịch học linh hoạt."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">H</div>
+          <div class="author-info">
+            <h5>Trần Văn Huy</h5>
+            <span data-vi="Học viên IELTS" data-en="IELTS Student">Học viên IELTS</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★½</div>
+        <p class="testimonial-text" data-vi='"Tôi học lớp người đi làm buổi tối, rất phù hợp thời gian biểu. TOEIC tăng từ 450 lên 720 sau 4 tháng. Cảm ơn thầy cô!"' data-en='"I took the evening working-adult class, which perfectly fit my schedule. My TOEIC went from 450 to 720 in 4 months. Thank you so much!"'>"Tôi học lớp người đi làm buổi tối, rất phù hợp thời gian biểu. TOEIC tăng từ 450 lên 720 sau 4 tháng. Cảm ơn thầy cô!"</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">M</div>
+          <div class="author-info">
+            <h5>Lê Thị Mai</h5>
+            <span data-vi="Học viên TOEIC" data-en="TOEIC Student">Học viên TOEIC</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REGISTRATION -->
+<section class="registration" id="contact">
+  <div class="container">
+    <div class="reg-inner">
+      <div class="reg-text">
+        <h2 data-vi="Đăng Ký Học Thử<br/>Miễn Phí Ngay Hôm Nay!" data-en="Register for a<br/>Free Trial Class Today!">Đăng Ký Học Thử<br/>Miễn Phí Ngay Hôm Nay!</h2>
+        <p data-vi="Trải nghiệm 1 buổi học hoàn toàn miễn phí. Gặp gỡ giáo viên, tham quan cơ sở và được tư vấn lộ trình phù hợp nhất cho bạn." data-en="Experience 1 completely free lesson. Meet the teachers, tour the facility, and receive personalized learning pathway advice.">Trải nghiệm 1 buổi học hoàn toàn miễn phí. Gặp gỡ giáo viên, tham quan cơ sở và được tư vấn lộ trình phù hợp nhất cho bạn.</p>
+        <ul class="reg-benefits">
+          <li><i class="fas fa-check-circle"></i> <span data-vi="Học thử 1 buổi miễn phí 100%" data-en="100% free trial lesson">Học thử 1 buổi miễn phí 100%</span></li>
+          <li><i class="fas fa-check-circle"></i> <span data-vi="Kiểm tra trình độ miễn phí" data-en="Free level assessment">Kiểm tra trình độ miễn phí</span></li>
+          <li><i class="fas fa-check-circle"></i> <span data-vi="Tư vấn lộ trình cá nhân hóa" data-en="Personalized learning roadmap">Tư vấn lộ trình cá nhân hóa</span></li>
+          <li><i class="fas fa-check-circle"></i> <span data-vi="Ưu đãi học phí cho học viên mới" data-en="Tuition discount for new students">Ưu đãi học phí cho học viên mới</span></li>
+          <li><i class="fas fa-check-circle"></i> <span data-vi="Nhận tài liệu học tập miễn phí" data-en="Free learning materials included">Nhận tài liệu học tập miễn phí</span></li>
+        </ul>
+      </div>
+      <div class="reg-form">
+        <h3><i class="fas fa-pen"></i> <span data-vi="Điền Thông Tin Đăng Ký" data-en="Fill In Your Details">Điền Thông Tin Đăng Ký</span></h3>
+        <form onsubmit="handleSubmit(event)">
+          <div class="form-group">
+            <input type="text" id="f-name" placeholder="Họ và tên học viên *" required
+              data-vi-placeholder="Họ và tên học viên *" data-en-placeholder="Student's full name *"/>
+          </div>
+          <div class="form-group">
+            <input type="tel" id="f-phone" placeholder="Số điện thoại liên hệ *" required
+              data-vi-placeholder="Số điện thoại liên hệ *" data-en-placeholder="Contact phone number *"/>
+          </div>
+          <div class="form-group">
+            <input type="number" id="f-age" placeholder="Tuổi của học viên" min="3" max="60"
+              data-vi-placeholder="Tuổi của học viên" data-en-placeholder="Student's age"/>
+          </div>
+          <div class="form-group">
+            <select id="f-course" required>
+              <option value="" data-vi="-- Chọn Khóa Học Quan Tâm --" data-en="-- Select Course of Interest --">-- Chọn Khóa Học Quan Tâm --</option>
+              <option data-vi="Tiếng Anh Mầm Non (3–5 tuổi)" data-en="Kindergarten English (3–5 years)">Tiếng Anh Mầm Non (3–5 tuổi)</option>
+              <option data-vi="Tiếng Anh Tiểu Học (6–11 tuổi)" data-en="Primary School English (6–11 years)">Tiếng Anh Tiểu Học (6–11 tuổi)</option>
+              <option data-vi="Tiếng Anh Thiếu Niên (12–17 tuổi)" data-en="Teen English (12–17 years)">Tiếng Anh Thiếu Niên (12–17 tuổi)</option>
+              <option data-vi="Tiếng Anh Giao Tiếp" data-en="Conversational English">Tiếng Anh Giao Tiếp</option>
+              <option data-vi="Tiếng Anh Người Đi Làm" data-en="Business English">Tiếng Anh Người Đi Làm</option>
+              <option data-vi="Luyện Thi IELTS" data-en="IELTS Preparation">Luyện Thi IELTS</option>
+              <option data-vi="Luyện Thi TOEIC" data-en="TOEIC Preparation">Luyện Thi TOEIC</option>
+              <option data-vi="Cambridge (Starters/Movers/Flyers)" data-en="Cambridge (Starters/Movers/Flyers)">Cambridge (Starters/Movers/Flyers)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <textarea id="f-note" placeholder="Ghi chú thêm (nếu có)..." rows="3"
+              data-vi-placeholder="Ghi chú thêm (nếu có)..." data-en-placeholder="Additional notes (optional)..."></textarea>
+          </div>
+          <button type="submit" class="form-submit" id="formSubmitBtn">
+            <i class="fas fa-paper-plane"></i> &nbsp;<span data-vi="Gửi Đăng Ký Ngay" data-en="Submit Registration">Gửi Đăng Ký Ngay</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWS -->
+<section class="news">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title"><span data-vi="Tin Tức" data-en="News">Tin Tức</span> <span data-vi="& Sự Kiện" data-en="& Events">& Sự Kiện</span></h2>
+      <p class="section-subtitle" data-vi="Cập nhật các hoạt động, sự kiện mới nhất từ Anh Trí Việt." data-en="Stay updated on the latest activities and events from Anh Tri Viet.">Cập nhật các hoạt động, sự kiện mới nhất từ Anh Trí Việt.</p>
+    </div>
+    <div class="news-grid">
+      <div class="news-card">
+        <div class="news-img"><img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=400&q=80" loading="lazy"/></div>
+        <div class="news-body">
+          <div class="news-date"><i class="fas fa-calendar-alt"></i> <span data-vi="20 Tháng 5, 2025" data-en="May 20, 2025">20 Tháng 5, 2025</span></div>
+          <h4 data-vi="Khai giảng khóa hè IELTS Intensive – Hè 2025" data-en="IELTS Intensive Summer Course Opening – Summer 2025">Khai giảng khóa hè IELTS Intensive – Hè 2025</h4>
+          <p data-vi="Khóa luyện thi IELTS cấp tốc 2 tháng hè, lịch học sáng chiều, dành cho học sinh THPT." data-en="2-month intensive IELTS exam prep course, morning and afternoon schedule, for high school students.">Khóa luyện thi IELTS cấp tốc 2 tháng hè, lịch học sáng chiều, dành cho học sinh THPT.</p>
+          <a class="read-more" href="#"><span data-vi="Đọc thêm" data-en="Read more">Đọc thêm</span> <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="news-card">
+        <div class="news-img"><img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=400&q=80" loading="lazy"/></div>
+        <div class="news-body">
+          <div class="news-date"><i class="fas fa-calendar-alt"></i> <span data-vi="10 Tháng 4, 2025" data-en="April 10, 2025">10 Tháng 4, 2025</span></div>
+          <h4 data-vi="Học viên Anh Trí Việt đạt Cambridge Movers xuất sắc" data-en="Anh Tri Viet Students Excel in Cambridge Movers">Học viên Anh Trí Việt đạt Cambridge Movers xuất sắc</h4>
+          <p data-vi="5 học viên tiểu học đạt điểm Shield trong kỳ thi Cambridge Movers tháng 3/2025." data-en="5 primary school students scored Shield in the Cambridge Movers exam in March 2025.">5 học viên tiểu học đạt điểm Shield trong kỳ thi Cambridge Movers tháng 3/2025.</p>
+          <a class="read-more" href="#"><span data-vi="Đọc thêm" data-en="Read more">Đọc thêm</span> <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="news-card">
+        <div class="news-img"><img src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc?w=400&q=80" loading="lazy"/></div>
+        <div class="news-body">
+          <div class="news-date"><i class="fas fa-calendar-alt"></i> <span data-vi="1 Tháng 3, 2025" data-en="March 1, 2025">1 Tháng 3, 2025</span></div>
+          <h4 data-vi="Khai trương khu vực học tập mới hiện đại hơn" data-en="Grand Opening of New Modern Learning Area">Khai trương khu vực học tập mới hiện đại hơn</h4>
+          <p data-vi="Anh Trí Việt mở rộng cơ sở với phòng học mới, trang bị máy chiếu, loa và điều hoà." data-en="Anh Tri Viet expanded facilities with new classrooms equipped with projectors, speakers and air conditioning.">Anh Trí Việt mở rộng cơ sở với phòng học mới, trang bị máy chiếu, loa và điều hoà.</p>
+          <a class="read-more" href="#"><span data-vi="Đọc thêm" data-en="Read more">Đọc thêm</span> <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MAP -->
+<section class="map-section">
+  <iframe src="https://maps.google.com/maps?q=S%E1%BB%91+13+Nguy%E1%BB%85n+T%E1%BA%A5t+Th%C3%A0nh%2C+Long+Xuy%C3%AAn%2C+An+Giang&t=&z=16&ie=UTF8&iwloc=&output=embed" loading="lazy" title="Anh Tri Viet Location"></iframe>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="#home">
+          <div class="logo-icon"><i class="fas fa-book-open"></i></div>
+          <div class="logo-text"><div class="brand">ANH TRÍ VIỆT</div><div class="sub">Fly Up Learning</div></div>
+        </a>
+        <p class="footer-desc" data-vi="Trung Tâm Ngoại Ngữ Anh Trí Việt – chuyên đào tạo Anh Văn toàn diện, được cấp phép bởi Sở Giáo Dục và Đào Tạo An Giang." data-en="Anh Tri Viet Language Center – specializing in comprehensive English training, licensed by the An Giang Department of Education and Training.">Trung Tâm Ngoại Ngữ Anh Trí Việt – chuyên đào tạo Anh Văn toàn diện, được cấp phép bởi Sở Giáo Dục và Đào Tạo An Giang.</p>
+        <div class="footer-social">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+          <a href="#"><i class="fab fa-tiktok"></i></a>
+          <a href="https://zalo.me/0971167593"><i class="fas fa-comment-dots"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5 data-vi="Khóa Học" data-en="Courses">Khóa Học</h5>
+        <ul class="footer-links">
+          <li><a href="#courses" data-vi="Tiếng Anh Mầm Non" data-en="Kindergarten English">Tiếng Anh Mầm Non</a></li>
+          <li><a href="#courses" data-vi="Tiếng Anh Tiểu Học" data-en="Primary English">Tiếng Anh Tiểu Học</a></li>
+          <li><a href="#courses" data-vi="Tiếng Anh Thiếu Niên" data-en="Teen English">Tiếng Anh Thiếu Niên</a></li>
+          <li><a href="#courses" data-vi="Tiếng Anh Giao Tiếp" data-en="Conversational English">Tiếng Anh Giao Tiếp</a></li>
+          <li><a href="#courses" data-vi="Người Đi Làm / TOEIC" data-en="Business English / TOEIC">Người Đi Làm / TOEIC</a></li>
+          <li><a href="#courses" data-vi="Luyện Thi IELTS" data-en="IELTS Preparation">Luyện Thi IELTS</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5 data-vi="Liên Kết" data-en="Quick Links">Liên Kết</h5>
+        <ul class="footer-links">
+          <li><a href="#home" data-vi="Trang Chủ" data-en="Home">Trang Chủ</a></li>
+          <li><a href="#why-us" data-vi="Về Chúng Tôi" data-en="About Us">Về Chúng Tôi</a></li>
+          <li><a href="#teachers" data-vi="Đội Ngũ Giáo Viên" data-en="Our Teachers">Đội Ngũ Giáo Viên</a></li>
+          <li><a href="#gallery" data-vi="Hình Ảnh" data-en="Gallery">Hình Ảnh</a></li>
+          <li><a href="#contact" data-vi="Đăng Ký Học" data-en="Register">Đăng Ký Học</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5 data-vi="Liên Hệ" data-en="Contact">Liên Hệ</h5>
+        <ul class="footer-contact">
+          <li><i class="fas fa-map-marker-alt"></i> <span data-vi="Số 13 Nguyễn Tất Thành, P. Mỹ Long, Long Xuyên, An Giang" data-en="No. 13 Nguyen Tat Thanh St., My Long Ward, Long Xuyen, An Giang">Số 13 Nguyễn Tất Thành, P. Mỹ Long, Long Xuyên, An Giang</span></li>
+          <li><i class="fas fa-phone"></i> <a href="tel:0971167593">0971.167.593</a></li>
+          <li><i class="fas fa-clock"></i> <span data-vi="7:00 – 22:00 | Thứ 2 – Chủ Nhật" data-en="7:00 AM – 10:00 PM | Mon – Sun">7:00 – 22:00 | Thứ 2 – Chủ Nhật</span></li>
+          <li><i class="fab fa-facebook"></i> <a href="#" data-vi="Facebook Anh Trí Việt" data-en="Anh Tri Viet Facebook">Facebook Anh Trí Việt</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <p>© 2025 <span>Trung Tâm Ngoại Ngữ Anh Trí Việt</span> | <span data-vi="Công Ty TNHH Giáo Dục Fly Up Learning | MST: 1603371072" data-en="Fly Up Learning Education Co., Ltd. | Tax ID: 1603371072">Công Ty TNHH Giáo Dục Fly Up Learning | MST: 1603371072</span></p>
+    </div>
+  </div>
+</footer>
+
+<!-- FLOATING -->
+<div class="float-phone"><a href="tel:0971167593"><i class="fas fa-phone-alt"></i> 0971.167.593</a></div>
+<div class="float-zalo"><a href="https://zalo.me/0971167593" title="Zalo">Zalo</a></div>
+<div class="back-to-top" id="backToTop"><a href="#home"><i class="fas fa-chevron-up"></i></a></div>
+
+<script>
+/* ===== LANGUAGE SYSTEM ===== */
+let currentLang = 'vi';
+
+function setLang(lang) {
+  currentLang = lang;
+  document.getElementById('btnVI').classList.toggle('active', lang === 'vi');
+  document.getElementById('btnEN').classList.toggle('active', lang === 'en');
+  document.documentElement.lang = lang === 'vi' ? 'vi' : 'en';
+
+  // Update all [data-vi] / [data-en] elements
+  document.querySelectorAll('[data-vi]').forEach(el => {
+    const val = el.getAttribute('data-' + lang);
+    if (val !== null) el.innerHTML = val;
+  });
+
+  // Update placeholder inputs
+  document.querySelectorAll('[data-vi-placeholder]').forEach(el => {
+    el.placeholder = el.getAttribute('data-' + lang + '-placeholder') || el.placeholder;
+  });
+
+  // Update select options
+  document.querySelectorAll('select option[data-vi]').forEach(opt => {
+    const val = opt.getAttribute('data-' + lang);
+    if (val) opt.textContent = val;
+  });
+
+  // Persist choice
+  localStorage.setItem('anhtriviet-lang', lang);
+}
+
+// Restore saved language
+(function() {
+  const saved = localStorage.getItem('anhtriviet-lang');
+  if (saved && saved !== 'vi') setLang(saved);
+})();
+
+/* ===== HAMBURGER ===== */
+function toggleMenu() {
+  document.getElementById('navMenu').classList.toggle('open');
+}
+
+/* ===== ACTIVE NAV ===== */
+const sections = document.querySelectorAll('section[id]');
+const navLinks = document.querySelectorAll('.nav-menu a');
+window.addEventListener('scroll', () => {
+  let cur = '';
+  sections.forEach(s => { if (window.scrollY >= s.offsetTop - 100) cur = s.id; });
+  navLinks.forEach(l => { l.classList.toggle('active', l.getAttribute('href') === '#' + cur); });
+  document.getElementById('backToTop').classList.toggle('visible', window.scrollY > 400);
+});
+
+/* ===== COUNTER ANIMATION ===== */
+let counted = false;
+const counters = document.querySelectorAll('.stat-num[data-target]');
+const statsObs = new IntersectionObserver(entries => {
+  if (entries[0].isIntersecting && !counted) {
+    counted = true;
+    counters.forEach(c => {
+      const target = +c.dataset.target;
+      let n = 0; const step = Math.ceil(target / 60);
+      const iv = setInterval(() => {
+        n = Math.min(n + step, target);
+        const hasPercent = c.closest('.stat-item').querySelector('.stat-label').textContent.includes('%');
+        c.textContent = n + (hasPercent ? '%' : '+');
+        if (n >= target) clearInterval(iv);
+      }, 25);
+    });
+  }
+}, { threshold: 0.3 });
+if (counters.length) statsObs.observe(counters[0].closest('.stats'));
+
+/* ===== VIDEO MODAL ===== */
+const YT_ID = 'YOUR_YOUTUBE_ID_HERE'; // ← Thay bằng YouTube video ID thực của bạn
+function openVideoModal() {
+  document.getElementById('videoIframe').src = 'https://www.youtube.com/embed/' + YT_ID + '?autoplay=1';
+  document.getElementById('videoModal').classList.add('active');
+  document.body.style.overflow = 'hidden';
+}
+function closeVideoModal() {
+  document.getElementById('videoIframe').src = '';
+  document.getElementById('videoModal').classList.remove('active');
+  document.body.style.overflow = '';
+}
+document.getElementById('videoModal').addEventListener('click', e => { if(e.target===e.currentTarget) closeVideoModal(); });
+
+/* ===== FORM SUBMIT ===== */
+function handleSubmit(e) {
+  e.preventDefault();
+  const btn = document.getElementById('formSubmitBtn');
+  const original = btn.innerHTML;
+  const successMsg = currentLang === 'vi'
+    ? '<i class="fas fa-check"></i> &nbsp;Đăng Ký Thành Công!'
+    : '<i class="fas fa-check"></i> &nbsp;Registration Successful!';
+  btn.innerHTML = successMsg;
+  btn.style.background = '#16a34a';
+  setTimeout(() => { btn.innerHTML = original; btn.style.background = ''; e.target.reset(); }, 3000);
+}
+
+/* ===== SCROLL REVEAL ===== */
+const revealEls = document.querySelectorAll('.course-card,.cert-card,.teacher-card,.testimonial-card,.news-card,.why-item');
+const revObs = new IntersectionObserver((entries) => {
+  entries.forEach((e, i) => {
+    if (e.isIntersecting) {
+      setTimeout(() => { e.target.style.opacity='1'; e.target.style.transform='translateY(0)'; }, i * 80);
+      revObs.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.1 });
+revealEls.forEach(el => {
+  el.style.opacity = '0';
+  el.style.transform = 'translateY(24px)';
+  el.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+  revObs.observe(el);
+});
+</script>
+</body>
+</html>
